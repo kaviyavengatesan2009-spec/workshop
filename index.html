@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f7ff">
+  <meta name="description" content="Find your people, try something new, and make something brilliant at Northstar College workshops.">
+  <title>Make Room for Wonder — Northstar Workshops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Northstar Workshops home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>northstar<span class="brand-light">/workshops</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#workshops">Workshops</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#register">Save your seat <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad" id="home">
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> NORTHSTAR STUDENT WORKSHOPS · WINTER 2026</div>
+          <h1>Make room<br>for <span class="serif-word">wonder.</span></h1>
+          <p class="hero-description">Curious about something? Come learn it, make it, and meet your kind of people. No experience needed—just show up as you are.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#register">Register now <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#workshops">Take a little look <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="avatar-stack" aria-hidden="true"><span>M</span><span>A</span><span>J</span><span>+</span></span><span>Good ideas. Better together.</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1100&q=85" alt="College students sharing ideas around a table">
+          </div>
+          <div class="hero-sticker"><span class="sticker-star" aria-hidden="true">✳</span><span>Small steps,<br>big sparks.</span></div>
+          <div class="hero-caption"><span class="caption-line"></span> YOUR NEXT FAVOURITE THING STARTS HERE</div>
+        </div>
+      </div>
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+    </section>
+
+    <section class="countdown-wrap" aria-label="Next workshop countdown">
+      <div class="countdown container">
+        <div class="countdown-copy"><span class="countdown-icon" aria-hidden="true">✦</span><div><span class="countdown-kicker">COMING UP</span><strong>Star</strong></div></div>
+        <div class="countdown-timer" id="countdown" data-date="2026-12-24T11:00:00" role="timer" aria-live="off" aria-label="Countdown to the Star workshop">
+          <div><strong id="days">--</strong><span>days</span></div><i>:</i>
+          <div><strong id="hours">--</strong><span>hrs</span></div><i>:</i>
+          <div><strong id="minutes">--</strong><span>min</span></div><i>:</i>
+          <div><strong id="seconds">--</strong><span>sec</span></div>
+        </div>
+        <a class="countdown-link" href="#register">Get in on it <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="workshops section-pad" id="workshops">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span><h2>Pick a thing.<br><span class="serif-word">Try a thing.</span></h2></div>
+          <p>Low-pressure, hands-on, and made for beginners. Bring a friend or come make a new one.</p>
+        </div>
+        <div class="workshop-grid">
+          <article class="workshop-card">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Laptop open to a colourful creative coding project" loading="lazy"><span class="card-tag tag-lilac">TECH, BUT MAKE IT FUN</span></div>
+            <div class="card-content"><div class="card-meta"><span>DEC 12, 2026</span><span>10:00 AM</span></div><h3>Creative Coding for Curious Minds</h3><p>Make colourful digital art with a few lines of code. No coding experience? Perfect—that's exactly the point.</p><div class="card-footer"><span>📍 Innovation Lab, Room 204</span><a href="#register" aria-label="Register for Creative Coding for Curious Minds">↗</a></div></div>
+          </article>
+          <article class="workshop-card">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=900&q=85" alt="Sketchbook and art supplies on a creative studio table" loading="lazy"><span class="card-tag tag-blue">MAKE SOMETHING YOU LOVE</span></div>
+            <div class="card-content"><div class="card-meta"><span>DEC 12, 2026</span><span>1:00 PM</span></div><h3>Illustration Without the Rules</h3><p>Play with colour, shapes, and happy accidents. Leave with a little piece of art that's entirely yours.</p><div class="card-footer"><span>📍 Arts Studio, Room 118</span><a href="#register" aria-label="Register for Illustration Without the Rules">↗</a></div></div>
+          </article>
+          <article class="workshop-card">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=85" alt="Students collaborating around a table" loading="lazy"><span class="card-tag tag-peach">IDEAS ARE BETTER SHARED</span></div>
+            <div class="card-content"><div class="card-meta"><span>DEC 13, 2026</span><span>11:00 AM</span></div><h3>Pitch Your Big Little Idea</h3><p>Got a tiny idea or a giant one? Learn to tell its story, build confidence, and make people lean in.</p><div class="card-footer"><span>📍 Student Hub, Room 301</span><a href="#register" aria-label="Register for Pitch Your Big Little Idea">↗</a></div></div>
+          </article>
+          <article class="workshop-card">
+            <div class="card-image"><img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=900&q=85" alt="Stars shining across a deep night sky" loading="lazy"><span class="card-tag tag-lilac">A LITTLE COSMIC CURIOSITY</span></div>
+            <div class="card-content"><div class="card-meta"><span>DEC 24, 2026</span><span>11:00 AM</span></div><h3>Star</h3><p>A beginner-friendly introduction to stars, with practical activities to help you learn the basics.</p><div class="card-footer"><span>📍 Main Building, LH1</span><a href="#register" aria-label="Register for Star">↗</a></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="schedule section-pad" id="schedule">
+      <div class="container schedule-layout">
+        <div class="schedule-intro"><span class="eyebrow">SAVE THE DATE(S)</span><h2>A little time<br>well <span class="serif-word">spent.</span></h2><p>Pick one, pick all four. Every workshop is free for Northstar students, and all materials are included.</p><a class="text-link" href="#register">Choose your spot <span aria-hidden="true">↗</span></a></div>
+        <div class="schedule-list" aria-label="Workshop schedule">
+          <article class="schedule-row"><div class="schedule-date"><strong>12</strong><span>DEC · SAT</span></div><div class="schedule-details"><span class="schedule-time">10:00 AM — 12:00 PM</span><h3>Creative Coding for Curious Minds</h3><span>Innovation Lab · Room 204</span></div><a href="#register" aria-label="Register for Creative Coding">↗</a></article>
+          <article class="schedule-row"><div class="schedule-date"><strong>12</strong><span>DEC · SAT</span></div><div class="schedule-details"><span class="schedule-time">1:00 PM — 3:00 PM</span><h3>Illustration Without the Rules</h3><span>Arts Studio · Room 118</span></div><a href="#register" aria-label="Register for Illustration">↗</a></article>
+          <article class="schedule-row"><div class="schedule-date"><strong>13</strong><span>DEC · SUN</span></div><div class="schedule-details"><span class="schedule-time">11:00 AM — 1:00 PM</span><h3>Pitch Your Big Little Idea</h3><span>Student Hub · Room 301</span></div><a href="#register" aria-label="Register for Pitch Your Big Little Idea">↗</a></article>
+          <article class="schedule-row"><div class="schedule-date"><strong>24</strong><span>DEC · THU</span></div><div class="schedule-details"><span class="schedule-time">11:00 AM</span><h3>Star</h3><span>Main Building · LH1</span></div><a href="#register" aria-label="Register for Star">↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="register section-pad" id="register">
+      <div class="container register-layout">
+        <div class="register-copy"><span class="eyebrow">YOUR SEAT IS WAITING</span><h2>Curiosity<br>looks good<br><span class="serif-word">on you.</span></h2><p>Pick a workshop, tell us a little about yourself, and you're on the list. We'll see you there!</p><div class="register-perk"><span aria-hidden="true">✦</span> Free for all Northstar students <span aria-hidden="true">✦</span></div></div>
+        <form class="registration-form" id="registration-form" novalidate>
+          <h3>Save your seat</h3><p class="form-intro">Just the basics. Takes less than a minute.</p>
+          <div class="form-field"><label for="student-name">Your name</label><input id="student-name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required minlength="2"><span class="field-error" id="name-error"></span></div>
+          <div class="form-field"><label for="student-email">College email</label><input id="student-email" name="email" type="email" autocomplete="email" placeholder="you@northstar.edu" required><span class="field-error" id="email-error"></span></div>
+          <div class="form-field form-row"><div><label for="department">Your department</label><select id="department" name="department" required><option value="" disabled selected>Pick one</option><option>Arts &amp; Humanities</option><option>Business</option><option>Computer Science</option><option>Education</option><option>Engineering</option><option>Health Sciences</option><option>Natural Sciences</option><option>Other</option></select><span class="field-error" id="department-error"></span></div><div><label for="workshop">Workshop</label><select id="workshop" name="workshop" required><option value="" disabled selected>Pick a workshop</option><option>Creative Coding for Curious Minds</option><option>Illustration Without the Rules</option><option>Pitch Your Big Little Idea</option><option>Star</option></select><span class="field-error" id="workshop-error"></span></div></div>
+          <button class="button button-primary submit-button" type="submit">Count me in <span aria-hidden="true">↗</span></button>
+          <p class="form-note">Your info stays with us. This demo form doesn't send or store your details.</p>
+          <div class="form-success" id="form-success" role="status" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-main">
+      <div><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span><span>northstar<span class="brand-light">/workshops</span></span></a><p>Curious minds make<br>the best kind of community.</p></div>
+      <div class="footer-contact"><span class="eyebrow">COME SAY HELLO</span><a href="mailto:studentlife@northstar.edu">studentlife@northstar.edu</a><a href="tel:+15550140126">(555) 014-0126</a><span>Northstar College · Student Life Office<br>42 College Way, Northstar, MA 01001</span></div>
+      <div class="footer-links"><span class="eyebrow">FIND YOUR WAY</span><a href="#workshops">Workshops</a><a href="#schedule">Schedule</a><a href="#register">Register</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Northstar College Student Life</span><span>Made for curious minds <span aria-hidden="true">✳</span></span></div>
+  </footer>
+</body>
+</html>
